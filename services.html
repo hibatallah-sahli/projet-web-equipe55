@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediLink - Médicaments</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- En-tête commun -->
+    <header>
+        <a href="index.html" class="logo">MediLink</a>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="apropos.html">À propos</a></li>
+                <li><a href="services.html" class="active">Médicaments</a></li>
+                <li><a href="galerie.html">Galerie</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="page-medicaments">
+
+        <!-- Introduction -->
+        <!-- Introduction -->
+        <section class="intro-medicaments">
+
+            <div class="contenu-intro">
+                <span class="sous-titre">Votre santé, notre priorité</span>
+
+                <h1>Trouvez votre médicament facilement.</h1>
+
+                <p>Consultez les disponibilités des médicaments dans les pharmacies par gouvernorat.</p>
+
+                <a href="#catalogue" class="btn-catalogue">
+                    Découvrir le catalogue ↓
+                </a>
+            </div>
+
+            <img src="images/pharmacienne.jpeg" alt="Pharmacienne dans une pharmacie" class="image-intro">
+
+
+
+        </section>
+
+        <!-- Recherche et filtres -->
+        <section class="filtres-medicaments">
+            <h2>Rechercher un médicament</h2>
+
+            <div class="zone-filtres">
+
+                <div class="champ-filtre">
+                    <label for="rechercheMedicament">Nom du médicament</label>
+                    <input type="text" id="rechercheMedicament" placeholder="Ex : Doliprane">
+                </div>
+
+                <div class="champ-filtre">
+                    <label for="gouvernorat">Gouvernorat</label>
+
+                    <select id="gouvernorat">
+                        <option value="">Tous les gouvernorats</option>
+                        <option value="Ariana">Ariana</option>
+                        <option value="Béja">Béja</option>
+                        <option value="Ben Arous">Ben Arous</option>
+                        <option value="Bizerte">Bizerte</option>
+                        <option value="Gabès">Gabès</option>
+                        <option value="Gafsa">Gafsa</option>
+                        <option value="Jendouba">Jendouba</option>
+                        <option value="Kairouan">Kairouan</option>
+                        <option value="Kasserine">Kasserine</option>
+                        <option value="Kébili">Kébili</option>
+                        <option value="Le Kef">Le Kef</option>
+                        <option value="Mahdia">Mahdia</option>
+                        <option value="La Manouba">La Manouba</option>
+                        <option value="Médenine">Médenine</option>
+                        <option value="Monastir">Monastir</option>
+                        <option value="Nabeul">Nabeul</option>
+                        <option value="Sfax">Sfax</option>
+                        <option value="Sidi Bouzid">Sidi Bouzid</option>
+                        <option value="Siliana">Siliana</option>
+                        <option value="Sousse">Sousse</option>
+                        <option value="Tataouine">Tataouine</option>
+                        <option value="Tozeur">Tozeur</option>
+                        <option value="Tunis">Tunis</option>
+                        <option value="Zaghouan">Zaghouan</option>
+                    </select>
+                </div>
+
+                <div class="champ-filtre">
+                    <label for="quantiteMedicament">Quantité recherchée</label>
+                    <input type="number" id="quantiteMedicament" min="1" placeholder="Ex : 2">
+                </div>
+
+                <button type="button" id="resetFiltres">
+                    Réinitialiser
+                </button>
+                <label class="filtre-favoris">
+                    <input type="checkbox" id="filtreFavoris">
+                    Mes favoris uniquement
+                </label>
+            </div>
+        </section>
+
+        <!-- Catalogue des médicaments -->
+        <section class="catalogue-medicaments">
+
+            <div class="titre-catalogue">
+                <h2>Notre catalogue</h2>
+                <p id="nombreResultats">6 résultats</p>
+            </div>
+
+            <div class="grille-medicaments" id="catalogue">
+
+                <!-- Médicament 1 -->
+                <article class="carte-medicament" id="medicament1" data-nom="Doliprane" data-region="Tunis"
+                    data-stock="15">
+
+                    <button type="button" class="btn-favori" id="favori1" aria-label="Ajouter Doliprane aux favoris"
+                        aria-pressed="false">♡</button>
+
+                    <img src="images/doliprane.jpeg" alt="Boîte de Doliprane">
+
+                    <h3>Doliprane</h3>
+                    <p>Pharmacie Jasmin (fictive)</p>
+                    <p>Gouvernorat : Tunis</p>
+                    <p>Stock : 15 boîtes</p>
+                    <span class="disponible">Disponible</span>
+
+                </article>
+
+                <!-- Médicament 2 -->
+                <article class="carte-medicament" id="medicament2" data-nom="Dafalgan" data-region="Sousse"
+                    data-stock="8">
+
+                    <button type="button" class="btn-favori" id="favori2" aria-label="Ajouter Dafalgan aux favoris"
+                        aria-pressed="false">♡</button>
+
+                    <img src="images/dafalgan.jpeg" alt="Boîte de Dafalgan">
+
+                    <h3>Dafalgan</h3>
+                    <p>Pharmacie Les Oliviers (fictive)</p>
+                    <p>Gouvernorat : Sousse</p>
+                    <p>Stock : 8 boîtes</p>
+                    <span class="disponible">Disponible</span>
+
+                </article>
+
+                <!-- Médicament 3 -->
+                <article class="carte-medicament" id="medicament3" data-nom="Smecta" data-region="Sfax" data-stock="12">
+
+                    <button type="button" class="btn-favori" id="favori3" aria-label="Ajouter Smecta aux favoris"
+                        aria-pressed="false">♡</button>
+
+                    <img src="images/smecta.jpeg" alt="Boîte de Smecta">
+
+                    <h3>Smecta</h3>
+                    <p>Pharmacie Horizon (fictive)</p>
+                    <p>Gouvernorat : Sfax</p>
+                    <p>Stock : 12 boîtes</p>
+                    <span class="disponible">Disponible</span>
+
+                </article>
+
+                <!-- Médicament 4 -->
+                <article class="carte-medicament" id="medicament4" data-nom="Gaviscon" data-region="Ariana"
+                    data-stock="0">
+
+                    <button type="button" class="btn-favori" id="favori4" aria-label="Ajouter Gaviscon aux favoris"
+                        aria-pressed="false">♡</button>
+
+                    <img src="images/gaviscon.jpeg" alt="Boîte de Gaviscon">
+
+                    <h3>Gaviscon</h3>
+                    <p>Pharmacie Orchidée (fictive)</p>
+                    <p>Gouvernorat : Ariana</p>
+                    <p>Stock : 0 boîte</p>
+                    <span class="indisponible">Indisponible</span>
+
+                </article>
+
+                <!-- Médicament 5 -->
+                <article class="carte-medicament" id="medicament5" data-nom="Spasfon" data-region="Nabeul"
+                    data-stock="6">
+
+                    <button type="button" class="btn-favori" id="favori5" aria-label="Ajouter Spasfon aux favoris"
+                        aria-pressed="false">♡</button>
+
+                    <img src="images/spasfon.jpeg" alt="Boîte de Spasfon">
+
+                    <h3>Spasfon</h3>
+                    <p>Pharmacie Azur (fictive)</p>
+                    <p>Gouvernorat : Nabeul</p>
+                    <p>Stock : 6 boîtes</p>
+                    <span class="disponible">Disponible</span>
+
+                </article>
+
+                <!-- Médicament 6 -->
+                <article class="carte-medicament" id="medicament6" data-nom="Efferalgan" data-region="Monastir"
+                    data-stock="10">
+
+                    <button type="button" class="btn-favori" id="favori6" aria-label="Ajouter Efferalgan aux favoris"
+                        aria-pressed="false">♡</button>
+
+                    <img src="images/efferalgan.jpeg" alt="Boîte d'Efferalgan">
+
+                    <h3>Efferalgan</h3>
+                    <p>Pharmacie Émeraude (fictive)</p>
+                    <p>Gouvernorat : Monastir</p>
+                    <p>Stock : 10 boîtes</p>
+                    <span class="disponible">Disponible</span>
+
+                </article>
+
+            </div>
+
+            <!-- Message si aucun résultat -->
+            <p id="aucunResultat" hidden>
+                Aucun médicament ne correspond à votre recherche.
+            </p>
+
+        </section>
+
+        <!-- Historique des recherches -->
+        <section class="section-historique">
+
+            <h2>Vos recherches récentes</h2>
+
+            <p>Retrouvez rapidement vos dernières recherches.</p>
+
+            <p id="historiqueVide">Aucune recherche récente.</p>
+
+            <div id="listeHistorique"></div>
+
+            <button type="button" id="effacerHistorique">
+                Effacer l'historique
+            </button>
+
+        </section>
+
+
+
+        </aside>
+
+    </main>
+
+    <!-- Pied de page commun -->
+    <footer>
+        <p>MediLink &copy; 2026 - Tous droits réservés.</p>
+        <a href="contact.html">Contactez-nous</a>
+    </footer>
+
+    <!-- Connexion au fichier JavaScript -->
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
